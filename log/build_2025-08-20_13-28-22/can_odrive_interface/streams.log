@@ -1,0 +1,38 @@
+[0.019s] Invoking command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface -- -j8 -l8
+[0.080s] [ 20%] Built target can_odrive_interface
+[0.133s] [ 40%] Built target position_node
+[0.145s] [ 60%] Built target velocity_node
+[0.145s] [ 80%] Built target read_encoder_node
+[0.147s] [100%] Built target torque_node
+[0.161s] Invoked command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface -- -j8 -l8
+[0.219s] Invoking command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface
+[0.229s] -- Install configuration: ""
+[0.230s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/library_path.sh
+[0.230s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/library_path.dsv
+[0.230s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/libcan_odrive_interface.so
+[0.230s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/velocity_node
+[0.230s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/position_node
+[0.230s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/torque_node
+[0.231s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/read_encoder_node
+[0.231s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/include
+[0.231s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/include/can_odrive_interface
+[0.231s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/include/can_odrive_interface/odrive_interface.hpp
+[0.231s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/ament_index/resource_index/package_run_dependencies/can_odrive_interface
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/ament_index/resource_index/parent_prefix_path/can_odrive_interface
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/ament_prefix_path.sh
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/ament_prefix_path.dsv
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/path.sh
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/path.dsv
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.bash
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.sh
+[0.232s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.zsh
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.dsv
+[0.233s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.dsv
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/ament_index/resource_index/packages/can_odrive_interface
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/can_odrive_interfaceConfig.cmake
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/can_odrive_interfaceConfig-version.cmake
+[0.233s] -- Up-to-date: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.xml
+[0.239s] Invoked command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface

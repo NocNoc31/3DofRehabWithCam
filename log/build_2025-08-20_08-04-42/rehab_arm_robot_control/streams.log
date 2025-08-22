@@ -1,0 +1,78 @@
+[0.015s] Invoking command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ubuntu/3dof_rehab/3dof_rehab_arm/src/rehab_arm_robot_control -DCMAKE_INSTALL_PREFIX=/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control
+[0.062s] -- The C compiler identification is GNU 11.4.0
+[0.138s] -- The CXX compiler identification is GNU 11.4.0
+[0.147s] -- Detecting C compiler ABI info
+[0.228s] -- Detecting C compiler ABI info - done
+[0.237s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.237s] -- Detecting C compile features
+[0.237s] -- Detecting C compile features - done
+[0.241s] -- Detecting CXX compiler ABI info
+[0.367s] -- Detecting CXX compiler ABI info - done
+[0.383s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.383s] -- Detecting CXX compile features
+[0.384s] -- Detecting CXX compile features - done
+[0.387s] -- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.568s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.677s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.917s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.996s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.004s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.017s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.039s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.070s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.853s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[3.053s] -- Found parameter_traits: 0.3.8 (/opt/ros/humble/share/parameter_traits/cmake)
+[3.199s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.204s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[3.256s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.271s] -- Found Threads: TRUE  
+[3.484s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.488s] -- Found rclcpp_lifecycle: 16.0.12 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[3.555s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[3.666s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[3.806s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.380s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[4.921s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[5.278s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[5.716s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.867s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.867s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/rehab_arm_robot_control/include>
+[5.867s] -- Configured cppcheck exclude dirs and/or files: 
+[5.868s] -- Added test 'lint_cmake' to check CMake code style
+[5.869s] -- Added test 'uncrustify' to check C / C++ code style
+[5.869s] -- Configured uncrustify additional arguments: 
+[5.870s] -- Added test 'xmllint' to check XML markup files
+[5.875s] -- Configuring done
+[5.945s] -- Generating done
+[5.951s] -- Build files have been written to: /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control
+[5.968s] Invoked command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ubuntu/3dof_rehab/3dof_rehab_arm/src/rehab_arm_robot_control -DCMAKE_INSTALL_PREFIX=/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control
+[5.969s] Invoking command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control -- -j8 -l8
+[6.044s] [ 25%] [32mBuilding CXX object CMakeFiles/state_reader.dir/src/state_reader.cpp.o[0m
+[6.044s] [ 50%] [32mBuilding CXX object CMakeFiles/planning.dir/src/planning.cpp.o[0m
+[10.305s] [ 75%] [32m[1mLinking CXX executable planning[0m
+[10.792s] [ 75%] Built target planning
+[27.899s] [100%] [32m[1mLinking CXX executable state_reader[0m
+[30.442s] [100%] Built target state_reader
+[30.495s] Invoked command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control -- -j8 -l8
+[30.622s] Invoking command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control
+[30.651s] -- Install configuration: ""
+[30.651s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/lib/rehab_arm_robot_control/state_reader
+[30.655s] -- Set runtime path of "/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/lib/rehab_arm_robot_control/state_reader" to ""
+[30.659s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/lib/rehab_arm_robot_control/planning
+[30.663s] -- Set runtime path of "/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/lib/rehab_arm_robot_control/planning" to ""
+[30.664s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/ament_index/resource_index/package_run_dependencies/rehab_arm_robot_control
+[30.664s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/ament_index/resource_index/parent_prefix_path/rehab_arm_robot_control
+[30.665s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/environment/ament_prefix_path.sh
+[30.665s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/environment/ament_prefix_path.dsv
+[30.668s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/environment/path.sh
+[30.668s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/environment/path.dsv
+[30.668s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/local_setup.bash
+[30.668s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/local_setup.sh
+[30.668s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/local_setup.zsh
+[30.670s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/local_setup.dsv
+[30.670s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/package.dsv
+[30.671s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/ament_index/resource_index/packages/rehab_arm_robot_control
+[30.671s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/cmake/rehab_arm_robot_controlConfig.cmake
+[30.671s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/cmake/rehab_arm_robot_controlConfig-version.cmake
+[30.671s] -- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control/share/rehab_arm_robot_control/package.xml
+[30.680s] Invoked command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/rehab_arm_robot_control

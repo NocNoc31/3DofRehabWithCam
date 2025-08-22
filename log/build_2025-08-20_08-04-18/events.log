@@ -1,0 +1,160 @@
+[0.000000] (-) TimerEvent: {}
+[0.000314] (-) JobUnselected: {'identifier': 'realsense2_camera'}
+[0.000547] (-) JobUnselected: {'identifier': 'realsense2_camera_msgs'}
+[0.000571] (-) JobUnselected: {'identifier': 'realsense2_description'}
+[0.000583] (-) JobUnselected: {'identifier': 'rehab_arm_robot'}
+[0.000594] (-) JobUnselected: {'identifier': 'rehab_arm_robot_control'}
+[0.000604] (-) JobUnselected: {'identifier': 'rehab_arm_robot_hardware_interface'}
+[0.000614] (-) JobUnselected: {'identifier': 'rehab_arm_robot_moveit_config'}
+[0.000626] (can_odrive_interface) JobQueued: {'identifier': 'can_odrive_interface', 'dependencies': OrderedDict()}
+[0.000640] (can_odrive_interface) JobStarted: {'identifier': 'can_odrive_interface'}
+[0.007698] (can_odrive_interface) JobProgress: {'identifier': 'can_odrive_interface', 'progress': 'cmake'}
+[0.008096] (can_odrive_interface) JobProgress: {'identifier': 'can_odrive_interface', 'progress': 'build'}
+[0.008568] (can_odrive_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface', '--', '-j8', '-l8'], 'cwd': '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'vi:en'), ('USER', 'ubuntu'), ('LC_TIME', 'vi_VN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface/lib:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera/lib:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs/lib:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN.UTF-8'), ('MANAGERPID', '2608'), ('SYSTEMD_EXEC_PID', '2874'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '9355'), ('COLCON_PREFIX_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'ubuntu'), ('JOURNAL_STREAM', '8:17346'), ('_', '/home/ubuntu/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/HP-15s:@/tmp/.ICE-unix/2846,unix/HP-15s:/tmp/.ICE-unix/2846'), ('INVOCATION_ID', 'f93780dbd92f4d94a836b5ae4b9dd303'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'vi_VN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_moveit_config:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_description:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:aab76524-3ca2-4072-b65b-8e6fbb323110'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'vi_VN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN.UTF-8'), ('LC_PAPER', 'vi_VN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_moveit_config:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_description:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface:/opt/ros/humble')]), 'shell': False}
+[0.050337] (can_odrive_interface) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/can_odrive_interface.dir/src/odrive_interface.cpp.o\x1b[0m\n'}
+[0.099852] (-) TimerEvent: {}
+[0.200174] (-) TimerEvent: {}
+[0.300573] (-) TimerEvent: {}
+[0.400897] (-) TimerEvent: {}
+[0.501226] (-) TimerEvent: {}
+[0.601589] (-) TimerEvent: {}
+[0.701924] (-) TimerEvent: {}
+[0.802254] (-) TimerEvent: {}
+[0.902602] (-) TimerEvent: {}
+[1.002923] (-) TimerEvent: {}
+[1.103246] (-) TimerEvent: {}
+[1.203584] (-) TimerEvent: {}
+[1.303902] (-) TimerEvent: {}
+[1.404203] (-) TimerEvent: {}
+[1.504501] (-) TimerEvent: {}
+[1.604834] (-) TimerEvent: {}
+[1.705148] (-) TimerEvent: {}
+[1.805479] (-) TimerEvent: {}
+[1.905823] (-) TimerEvent: {}
+[2.006188] (-) TimerEvent: {}
+[2.106491] (-) TimerEvent: {}
+[2.122698] (can_odrive_interface) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking CXX shared library libcan_odrive_interface.so\x1b[0m\n'}
+[2.206520] (can_odrive_interface) StdoutLine: {'line': b'[ 20%] Built target can_odrive_interface\n'}
+[2.206709] (-) TimerEvent: {}
+[2.222583] (can_odrive_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/position_node.dir/test/test_position.cpp.o\x1b[0m\n'}
+[2.222801] (can_odrive_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/velocity_node.dir/test/test_velocity.cpp.o\x1b[0m\n'}
+[2.222875] (can_odrive_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/torque_node.dir/test/test_torque.cpp.o\x1b[0m\n'}
+[2.222940] (can_odrive_interface) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/read_encoder_node.dir/test/test_read_encoder.cpp.o\x1b[0m\n'}
+[2.306850] (-) TimerEvent: {}
+[2.407208] (-) TimerEvent: {}
+[2.507569] (-) TimerEvent: {}
+[2.608512] (-) TimerEvent: {}
+[2.708881] (-) TimerEvent: {}
+[2.809254] (-) TimerEvent: {}
+[2.909621] (-) TimerEvent: {}
+[3.009958] (-) TimerEvent: {}
+[3.110359] (-) TimerEvent: {}
+[3.210771] (-) TimerEvent: {}
+[3.311125] (-) TimerEvent: {}
+[3.411489] (-) TimerEvent: {}
+[3.511820] (-) TimerEvent: {}
+[3.612136] (-) TimerEvent: {}
+[3.712525] (-) TimerEvent: {}
+[3.812913] (-) TimerEvent: {}
+[3.913243] (-) TimerEvent: {}
+[4.013637] (-) TimerEvent: {}
+[4.113999] (-) TimerEvent: {}
+[4.214378] (-) TimerEvent: {}
+[4.314746] (-) TimerEvent: {}
+[4.415105] (-) TimerEvent: {}
+[4.515470] (-) TimerEvent: {}
+[4.615834] (-) TimerEvent: {}
+[4.716202] (-) TimerEvent: {}
+[4.816565] (-) TimerEvent: {}
+[4.837253] (can_odrive_interface) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable torque_node\x1b[0m\n'}
+[4.900645] (can_odrive_interface) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX executable velocity_node\x1b[0m\n'}
+[4.916692] (-) TimerEvent: {}
+[4.953139] (can_odrive_interface) StdoutLine: {'line': b'[ 80%] Built target torque_node\n'}
+[5.010662] (can_odrive_interface) StdoutLine: {'line': b'[ 80%] Built target velocity_node\n'}
+[5.016798] (-) TimerEvent: {}
+[5.117144] (-) TimerEvent: {}
+[5.217523] (-) TimerEvent: {}
+[5.317862] (-) TimerEvent: {}
+[5.418232] (-) TimerEvent: {}
+[5.518581] (-) TimerEvent: {}
+[5.618920] (-) TimerEvent: {}
+[5.719304] (-) TimerEvent: {}
+[5.819640] (-) TimerEvent: {}
+[5.919972] (-) TimerEvent: {}
+[6.020327] (-) TimerEvent: {}
+[6.120749] (-) TimerEvent: {}
+[6.221117] (-) TimerEvent: {}
+[6.321463] (-) TimerEvent: {}
+[6.421806] (-) TimerEvent: {}
+[6.522079] (-) TimerEvent: {}
+[6.622413] (-) TimerEvent: {}
+[6.722826] (-) TimerEvent: {}
+[6.823123] (-) TimerEvent: {}
+[6.923359] (-) TimerEvent: {}
+[7.023610] (-) TimerEvent: {}
+[7.123961] (-) TimerEvent: {}
+[7.224296] (-) TimerEvent: {}
+[7.324530] (-) TimerEvent: {}
+[7.424846] (-) TimerEvent: {}
+[7.525114] (-) TimerEvent: {}
+[7.625359] (-) TimerEvent: {}
+[7.725726] (-) TimerEvent: {}
+[7.826022] (-) TimerEvent: {}
+[7.926317] (-) TimerEvent: {}
+[8.026571] (-) TimerEvent: {}
+[8.126848] (-) TimerEvent: {}
+[8.227139] (-) TimerEvent: {}
+[8.327419] (-) TimerEvent: {}
+[8.427676] (-) TimerEvent: {}
+[8.528030] (-) TimerEvent: {}
+[8.628434] (-) TimerEvent: {}
+[8.728766] (-) TimerEvent: {}
+[8.742825] (can_odrive_interface) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX executable position_node\x1b[0m\n'}
+[8.828965] (-) TimerEvent: {}
+[8.870243] (can_odrive_interface) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable read_encoder_node\x1b[0m\n'}
+[8.929084] (-) TimerEvent: {}
+[9.029457] (-) TimerEvent: {}
+[9.079522] (can_odrive_interface) StdoutLine: {'line': b'[100%] Built target position_node\n'}
+[9.129657] (-) TimerEvent: {}
+[9.180441] (can_odrive_interface) StdoutLine: {'line': b'[100%] Built target read_encoder_node\n'}
+[9.188948] (can_odrive_interface) CommandEnded: {'returncode': 0}
+[9.219157] (can_odrive_interface) JobProgress: {'identifier': 'can_odrive_interface', 'progress': 'install'}
+[9.225894] (can_odrive_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface'], 'cwd': '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'vi:en'), ('USER', 'ubuntu'), ('LC_TIME', 'vi_VN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface/lib:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera/lib:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs/lib:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/ubuntu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN.UTF-8'), ('MANAGERPID', '2608'), ('SYSTEMD_EXEC_PID', '2874'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '9355'), ('COLCON_PREFIX_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'ubuntu'), ('JOURNAL_STREAM', '8:17346'), ('_', '/home/ubuntu/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ubuntu'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/ubuntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/HP-15s:@/tmp/.ICE-unix/2846,unix/HP-15s:/tmp/.ICE-unix/2846'), ('INVOCATION_ID', 'f93780dbd92f4d94a836b5ae4b9dd303'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'vi_VN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_moveit_config:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_description:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:aab76524-3ca2-4072-b65b-8e6fbb323110'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'vi_VN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN.UTF-8'), ('LC_PAPER', 'vi_VN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_moveit_config:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_description:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs:/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface:/opt/ros/humble')]), 'shell': False}
+[9.229758] (-) TimerEvent: {}
+[9.232691] (can_odrive_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.232827] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/library_path.sh\n'}
+[9.233062] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/library_path.dsv\n'}
+[9.233218] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/libcan_odrive_interface.so\n'}
+[9.233557] (can_odrive_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/libcan_odrive_interface.so" to ""\n'}
+[9.233623] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/velocity_node\n'}
+[9.233887] (can_odrive_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/velocity_node" to ""\n'}
+[9.233947] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/position_node\n'}
+[9.236299] (can_odrive_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/position_node" to ""\n'}
+[9.236447] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/torque_node\n'}
+[9.236791] (can_odrive_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/torque_node" to ""\n'}
+[9.236845] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/read_encoder_node\n'}
+[9.239428] (can_odrive_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/can_odrive_interface/read_encoder_node" to ""\n'}
+[9.239508] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/include\n'}
+[9.239569] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/include/can_odrive_interface\n'}
+[9.239627] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/include/can_odrive_interface/odrive_interface.hpp\n'}
+[9.239687] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/ament_index/resource_index/package_run_dependencies/can_odrive_interface\n'}
+[9.239784] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/ament_index/resource_index/parent_prefix_path/can_odrive_interface\n'}
+[9.239912] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/ament_prefix_path.sh\n'}
+[9.239981] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/ament_prefix_path.dsv\n'}
+[9.240112] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/path.sh\n'}
+[9.240175] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/environment/path.dsv\n'}
+[9.240294] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.bash\n'}
+[9.240417] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.sh\n'}
+[9.240557] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.zsh\n'}
+[9.240653] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/local_setup.dsv\n'}
+[9.240736] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.dsv\n'}
+[9.240848] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/ament_index/resource_index/packages/can_odrive_interface\n'}
+[9.240931] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.241016] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.241113] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.241199] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/can_odrive_interfaceConfig.cmake\n'}
+[9.241270] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/cmake/can_odrive_interfaceConfig-version.cmake\n'}
+[9.241473] (can_odrive_interface) StdoutLine: {'line': b'-- Installing: /home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.xml\n'}
+[9.242888] (can_odrive_interface) CommandEnded: {'returncode': 0}
+[9.285557] (can_odrive_interface) JobEnded: {'identifier': 'can_odrive_interface', 'rc': 0}
+[9.286021] (-) EventReactorShutdown: {}

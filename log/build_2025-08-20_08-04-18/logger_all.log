@@ -1,0 +1,261 @@
+[0.093s] DEBUG:colcon:Command line arguments: ['/home/ubuntu/.local/bin/colcon', 'build', '--packages-select', 'can_odrive_interface']
+[0.093s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['can_odrive_interface'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7106a3469ea0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7106a3562950>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7106a3562950>>)
+[0.232s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.233s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ubuntu/3dof_rehab/3dof_rehab_arm'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/can_odrive_interface) by extension 'ros'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/can_odrive_interface' with type 'ros.ament_cmake' and name 'can_odrive_interface'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ros'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['cmake', 'python']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'cmake'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'python'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['python_setup_py']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'python_setup_py'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ros'
+[0.248s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_camera' with type 'ros.ament_cmake' and name 'realsense2_camera'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ignore_ament_install'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['colcon_pkg']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'colcon_pkg'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['colcon_meta']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'colcon_meta'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['ros']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ros'
+[0.249s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_camera_msgs' with type 'ros.ament_cmake' and name 'realsense2_camera_msgs'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_description' with type 'ros.ament_cmake' and name 'realsense2_description'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ros'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['cmake', 'python']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'cmake'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'python'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['python_setup_py']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'python_setup_py'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot) by extension 'ros'
+[0.251s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rehab_arm_robot' with type 'ros.ament_cmake' and name 'rehab_arm_robot'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_control) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rehab_arm_robot_control' with type 'ros.ament_cmake' and name 'rehab_arm_robot_control'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_hardware_interface) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rehab_arm_robot_hardware_interface' with type 'ros.ament_cmake' and name 'rehab_arm_robot_hardware_interface'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extensions ['colcon_meta']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extension 'colcon_meta'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extensions ['ros']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rehab_arm_robot_moveit_config) by extension 'ros'
+[0.254s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rehab_arm_robot_moveit_config' with type 'ros.ament_cmake' and name 'rehab_arm_robot_moveit_config'
+[0.254s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.254s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.254s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.254s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.254s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.277s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'realsense2_camera_msgs' in 'src/realsense-ros/realsense2_camera_msgs'
+[0.277s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rehab_arm_robot' in 'src/rehab_arm_robot'
+[0.277s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rehab_arm_robot_control' in 'src/rehab_arm_robot_control'
+[0.277s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'realsense2_camera' in 'src/realsense-ros/realsense2_camera'
+[0.277s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'realsense2_description' in 'src/realsense-ros/realsense2_description'
+[0.277s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rehab_arm_robot_hardware_interface' in 'src/rehab_arm_robot_hardware_interface'
+[0.277s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rehab_arm_robot_moveit_config' in 'src/rehab_arm_robot_moveit_config'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'cmake_args' from command line to 'None'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'cmake_target' from command line to 'None'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.277s] Level 5:colcon.colcon_core.verb:set package 'can_odrive_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.277s] DEBUG:colcon.colcon_core.verb:Building package 'can_odrive_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface', 'merge_install': False, 'path': '/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/can_odrive_interface', 'symlink_install': False, 'test_result_base': None}
+[0.277s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.278s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.278s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/can_odrive_interface' with build type 'ament_cmake'
+[0.279s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/can_odrive_interface'
+[0.280s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.280s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.280s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_hardware_interface' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/rehab_arm_robot_control' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/realsense2_camera_msgs' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.281s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.290s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface -- -j8 -l8
+[9.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface -- -j8 -l8
+[9.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface
+[9.521s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(can_odrive_interface)
+[9.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/3dof_rehab/3dof_rehab_arm/build/can_odrive_interface
+[9.523s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface' for CMake module files
+[9.524s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface' for CMake config files
+[9.524s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_odrive_interface', 'cmake_prefix_path')
+[9.524s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/cmake_prefix_path.ps1'
+[9.524s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/cmake_prefix_path.dsv'
+[9.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/cmake_prefix_path.sh'
+[9.525s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib'
+[9.525s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_odrive_interface', 'ld_library_path_lib')
+[9.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/ld_library_path_lib.ps1'
+[9.526s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/ld_library_path_lib.dsv'
+[9.526s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/ld_library_path_lib.sh'
+[9.526s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/bin'
+[9.526s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/pkgconfig/can_odrive_interface.pc'
+[9.527s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/python3.10/site-packages'
+[9.528s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/bin'
+[9.528s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.ps1'
+[9.528s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.dsv'
+[9.529s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.sh'
+[9.529s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.bash'
+[9.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.zsh'
+[9.530s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/colcon-core/packages/can_odrive_interface)
+[9.559s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(can_odrive_interface)
+[9.559s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface' for CMake module files
+[9.560s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface' for CMake config files
+[9.560s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_odrive_interface', 'cmake_prefix_path')
+[9.560s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/cmake_prefix_path.ps1'
+[9.560s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/cmake_prefix_path.dsv'
+[9.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/cmake_prefix_path.sh'
+[9.561s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib'
+[9.561s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_odrive_interface', 'ld_library_path_lib')
+[9.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/ld_library_path_lib.ps1'
+[9.561s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/ld_library_path_lib.dsv'
+[9.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/hook/ld_library_path_lib.sh'
+[9.562s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/bin'
+[9.562s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/pkgconfig/can_odrive_interface.pc'
+[9.562s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/lib/python3.10/site-packages'
+[9.562s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/bin'
+[9.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.ps1'
+[9.563s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.dsv'
+[9.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.sh'
+[9.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.bash'
+[9.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/can_odrive_interface/package.zsh'
+[9.564s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/can_odrive_interface/share/colcon-core/packages/can_odrive_interface)
+[9.564s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.564s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.564s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.564s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.575s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.575s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.575s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.583s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.583s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/local_setup.ps1'
+[9.584s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/_local_setup_util_ps1.py'
+[9.585s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/setup.ps1'
+[9.586s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/local_setup.sh'
+[9.586s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/_local_setup_util_sh.py'
+[9.587s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/setup.sh'
+[9.588s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/local_setup.bash'
+[9.588s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/setup.bash'
+[9.589s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/local_setup.zsh'
+[9.589s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/3dof_rehab/3dof_rehab_arm/install/setup.zsh'

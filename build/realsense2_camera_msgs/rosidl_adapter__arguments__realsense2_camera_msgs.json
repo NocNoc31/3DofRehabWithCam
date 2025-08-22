@@ -1,0 +1,10 @@
+{
+  "package_name": "realsense2_camera_msgs",
+  "non_idl_tuples": [
+    "/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/realsense-ros/realsense2_camera_msgs:msg/IMUInfo.msg",
+    "/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/realsense-ros/realsense2_camera_msgs:msg/Extrinsics.msg",
+    "/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/realsense-ros/realsense2_camera_msgs:msg/Metadata.msg",
+    "/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/realsense-ros/realsense2_camera_msgs:msg/RGBD.msg",
+    "/home/ubuntu/3dof_rehab/3dof_rehab_arm/src/realsense-ros/realsense2_camera_msgs:srv/DeviceInfo.srv"
+  ]
+}

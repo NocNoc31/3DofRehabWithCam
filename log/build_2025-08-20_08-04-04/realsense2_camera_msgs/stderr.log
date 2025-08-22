@@ -1,0 +1,118 @@
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/opt/ros/humble/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 38, in <module>
+  File "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 38, in <module>
+    sys.exit(main())
+    sys.exit(main())
+  File "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 34, in main
+  File "/opt/ros/humble/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 34, in main
+    generate_cpp(args.generator_arguments_file)
+    generate_c(args.generator_arguments_file)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_cpp/__init__.py", line 38, in generate_cpp
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_c/__init__.py", line 37, in generate_c
+    return generate_files(
+    return generate_files(
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_cmake/__init__.py", line 74, in generate_files
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_cmake/__init__.py", line 74, in generate_files
+Traceback (most recent call last):
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/_vendor/packaging/version.py", line 56, in parse
+    idl_file = parse_idl_file(locator)
+    idl_file = parse_idl_file(locator)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 64, in parse_idl_file
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 64, in parse_idl_file
+    content = parse_idl_string(string, png_file=png_file)
+    content = parse_idl_string(string, png_file=png_file)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 72, in parse_idl_string
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 72, in parse_idl_string
+    tree = get_ast_from_idl_string(idl_string)
+    tree = get_ast_from_idl_string(idl_string)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 88, in get_ast_from_idl_string
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 88, in get_ast_from_idl_string
+    _parser = Lark(grammar, start='specification', maybe_placeholders=False)
+    _parser = Lark(grammar, start='specification', maybe_placeholders=False)
+  File "/usr/lib/python3/dist-packages/lark/lark.py", line 333, in __init__
+  File "/usr/lib/python3/dist-packages/lark/lark.py", line 333, in __init__
+    self.grammar, used_files = load_grammar(grammar, self.source_path, self.options.import_paths, self.options.keep_all_tokens)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 1408, in load_grammar
+    self.grammar, used_files = load_grammar(grammar, self.source_path, self.options.import_paths, self.options.keep_all_tokens)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 1408, in load_grammar
+    return Version(version)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/_vendor/packaging/version.py", line 277, in __init__
+    raise InvalidVersion("Invalid version: '{0}'".format(version))
+pkg_resources.extern.packaging.version.InvalidVersion: Invalid version: '.dist-info'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ubuntu/3dof_rehab/3dof_rehab_arm/build/realsense2_camera_msgs/ament_cmake_python/realsense2_camera_msgs/setup.py", line 1, in <module>
+    from setuptools import find_packages
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/setuptools/__init__.py", line 16, in <module>
+    builder.load_grammar(grammar, source)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 1233, in load_grammar
+    builder.load_grammar(grammar, source)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 1248, in load_grammar
+    tree = _parse_grammar(grammar_text, grammar_name)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 961, in _parse_grammar
+    tree = _get_parser().parse(text + '\n', start)
+  File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 99, in parse
+    self.do_import(dotted_path, base_path, aliases, mangle)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 1321, in do_import
+    import setuptools.version
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/setuptools/version.py", line 1, in <module>
+    return self.parser.parse(stream, chosen_start, **kw)
+  File "/usr/lib/python3/dist-packages/lark/parsers/lalr_parser.py", line 41, in parse
+    gb.load_grammar(text, joined_path, mangle)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 1233, in load_grammar
+    tree = _parse_grammar(grammar_text, grammar_name)
+  File "/usr/lib/python3/dist-packages/lark/load_grammar.py", line 973, in _parse_grammar
+    import pkg_resources
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 3243, in <module>
+    return PrepareGrammar().transform(tree)
+  File "/usr/lib/python3/dist-packages/lark/visitors.py", line 272, in transform
+    subtree.children = list(self._transform_children(subtree.children))
+  File "/usr/lib/python3/dist-packages/lark/visitors.py", line 135, in _transform_children
+    return self.parser.parse(lexer, start)
+  File "/usr/lib/python3/dist-packages/lark/parsers/lalr_parser.py", line 171, in parse
+    def _transform_children(self, children):
+    return self.parse_from_state(parser_state)
+KeyboardInterrupt
+  File "/usr/lib/python3/dist-packages/lark/parsers/lalr_parser.py", line 179, in parse_from_state
+    state.feed_token(token)
+  File "/usr/lib/python3/dist-packages/lark/parsers/lalr_parser.py", line 153, in feed_token
+    assert _action is Shift
+KeyboardInterrupt
+    def _initialize_master_working_set():
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 3226, in _call_aside
+    f(*args, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 3255, in _initialize_master_working_set
+    working_set = WorkingSet._build_master()
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 559, in _build_master
+    ws = cls()
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 552, in __init__
+    self.add_entry(entry)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 608, in add_entry
+    for dist in find_distributions(entry, True):
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 2059, in find_on_path
+    path_item_entries = _by_version_descending(filtered)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 2029, in _by_version_descending
+    return sorted(names, key=_by_version, reverse=True)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 2027, in _by_version
+    return [packaging.version.parse(part) for part in parts]
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/__init__.py", line 2027, in <listcomp>
+    return [packaging.version.parse(part) for part in parts]
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/_vendor/packaging/version.py", line 58, in parse
+    return LegacyVersion(version)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/_vendor/packaging/version.py", line 110, in __init__
+    self._key = _legacy_cmpkey(self._version)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/_vendor/packaging/version.py", line 217, in _legacy_cmpkey
+    for part in _parse_version_parts(version.lower()):
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/pkg_resources/_vendor/packaging/version.py", line 195, in _parse_version_parts
+    if part[:1] in "0123456789":
+KeyboardInterrupt
+gmake[2]: *** [CMakeFiles/realsense2_camera_msgs__rosidl_generator_c.dir/build.make:181: rosidl_generator_c/realsense2_camera_msgs/msg/imu_info.h] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:212: CMakeFiles/realsense2_camera_msgs__rosidl_generator_c.dir/all] Interrupt
+gmake[2]: *** [CMakeFiles/realsense2_camera_msgs__cpp.dir/build.make:201: rosidl_generator_cpp/realsense2_camera_msgs/msg/imu_info.hpp] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:317: CMakeFiles/realsense2_camera_msgs__cpp.dir/all] Interrupt
+gmake[2]: *** [CMakeFiles/ament_cmake_python_build_realsense2_camera_msgs_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_realsense2_camera_msgs_egg] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:447: CMakeFiles/ament_cmake_python_build_realsense2_camera_msgs_egg.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt
